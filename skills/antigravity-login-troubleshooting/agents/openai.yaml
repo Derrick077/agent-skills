@@ -1,0 +1,6 @@
+interface:
+  display_name: "Antigravity Login Troubleshooter"
+  short_description: "Diagnose Antigravity sign-in and model errors"
+  default_prompt: "Use $antigravity-login-troubleshooting to diagnose my Google Antigravity error safely."
+policy:
+  allow_implicit_invocation: true
