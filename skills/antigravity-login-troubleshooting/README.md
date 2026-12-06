@@ -151,6 +151,13 @@ dial tcp [IPv6 address]:443: i/o timeout
 4. 是否在本机、容器或 Remote SSH 中运行；
 5. 已执行的连通性测试及其 HTTP 状态码。
 
+## ⚠️ 免责声明
+
+- **按原样提供**：本 skill 及附带提示词仅用于个人学习与合法的故障排查，按“现状（AS IS）”提供，不对其准确性、完整性或特定环境下的适用性作任何明示或暗示的担保。
+- **操作风险自担**：AI Agent 在排查过程中可能会建议执行终端命令或修改本地配置（如环境变量、代理设置、`LaunchAgent`、注册表等）。请在执行或授权任何修改前**自行审查命令内容并做好重要配置或数据备份**；因使用或误用本 skill 导致的系统异常、网络故障、数据丢失或账号问题，作者不承担任何责任。
+- **合规与防篡改**：严禁将本 skill 用于任何未授权访问、网络攻击、绕过服务商安全或地区限制等违法违规用途。请仅从官方仓库（`https://github.com/Derrick077/agent-skills`）获取文件；使用前建议先阅读 `SKILL.md` 与 `references/platform-playbook.md`，避免使用来源不明的第三方修改版。
+- **非官方声明**：本项目为独立开源项目，与 Google（Antigravity）或 OpenAI（Codex）均无官方隶属或合作关系。
+
 ## License
 
 [MIT License](../../LICENSE)
