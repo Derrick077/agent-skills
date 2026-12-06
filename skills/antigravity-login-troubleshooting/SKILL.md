@@ -38,7 +38,7 @@ Read [the platform playbook](references/platform-playbook.md) for commands and e
 
 ## Persistent configuration
 
-Only create persistent configuration after the user explicitly asks. Keep the proxy endpoint configurable, verify it is a traffic proxy rather than a Clash/Mihomo controller API port, and say that a future port change requires updating the configuration. On macOS, a user LaunchAgent can set session environment variables at login; on Windows, user environment variables or a supported application proxy setting are preferable. Always provide the uninstall/reversal action.
+Only create persistent configuration after the user explicitly asks. Never hardcode `7897`, `7890`, or any other common proxy port in a reusable skill or default command. Discover the active HTTP/HTTPS or mixed proxy endpoint from the user’s proxy client or operating system, verify it is a traffic proxy rather than a Clash/Mihomo controller API port, then substitute that exact endpoint only for the current user. Say that a future port change requires updating the configuration. On macOS, a user LaunchAgent can set session environment variables at login; on Windows, user environment variables or a supported application proxy setting are preferable. Always provide the uninstall/reversal action.
 
 ## Handoff
 

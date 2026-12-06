@@ -1,6 +1,6 @@
 # Antigravity platform playbook
 
-Use only commands that match the user’s operating system. Substitute the actual local HTTP/mixed proxy port. Never guess that a Clash/Mihomo controller port is a traffic proxy: a controller typically returns `404` to an HTTP `CONNECT` request.
+Use only commands that match the user’s operating system. Replace `PORT` with the actual local HTTP/HTTPS or mixed proxy port discovered for that machine; `7890` and `7897` are examples seen in some clients, not defaults. Never guess that a Clash/Mihomo controller port is a traffic proxy: a controller typically returns `404` to an HTTP `CONNECT` request.
 
 ## Safe endpoint checks
 
